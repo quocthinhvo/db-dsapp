@@ -21,4 +21,4 @@
 * **Bài tập**: Thực hành: ứng dụng giả lập hệ quản trị CSDL đơn giản
 
 
-![alt text](Capture.PNG)
+![alt text](image-1.png)
